@@ -29,16 +29,20 @@ export function ProductPage() {
         <div className="product-detail__breadcrumbs"><Link to="/collection">The collection</Link><span>/</span><span>{product.name}</span></div>
         <div className="product-detail__layout">
           <div className="product-detail__visual">
-            <img
-              src={product.imageSmall}
-              srcSet={`${product.imageSmall} 560w, ${product.image} 1100w`}
-              sizes="(max-width: 760px) 100vw, 55vw"
-              alt={product.alt}
-              width="1100"
-              height="1300"
-              fetchPriority="high"
-              decoding="async"
-            />
+            {product.video ? (
+              <video src={product.video} aria-label={product.alt} autoPlay muted loop playsInline controls preload="metadata" />
+            ) : (
+              <img
+                src={product.imageSmall}
+                srcSet={`${product.imageSmall} 560w, ${product.image} 1100w`}
+                sizes="(max-width: 760px) 100vw, 55vw"
+                alt={product.alt}
+                width="1100"
+                height="1300"
+                fetchPriority="high"
+                decoding="async"
+              />
+            )}
             <span className="product-detail__image-label">ÉLORA / {product.category.toUpperCase()}</span>
           </div>
           <div className="product-detail__copy">

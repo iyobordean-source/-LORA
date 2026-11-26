@@ -1,5 +1,16 @@
 export const products = [
   {
+    id: 'special-edition',
+    slug: 'special-edition',
+    name: 'The Special Edition',
+    category: 'Special Edition',
+    price: 799,
+    video: '/videos/special-edition.mp4',
+    alt: 'A special edition ÉLORA handbag shown in the supplied product video',
+    description: 'A special piece from the ÉLORA edit, presented in motion. Enquire for availability and details.',
+    badge: 'Special edition',
+  },
+  {
     id: 'aurea-tote',
     slug: 'aurea-tote',
     name: 'Auréa Tote',
@@ -55,17 +66,6 @@ export const products = [
     description: 'A composed top-handle shape with a softly structured profile and an easy, familiar feel.',
   },
   {
-    id: 'solstice-chain',
-    slug: 'solstice-chain',
-    name: 'Solstice Chain',
-    category: 'Shoulder Bags',
-    price: 920,
-    image: '/images/solstice-lg.webp',
-    imageSmall: '/images/solstice-sm.webp',
-    alt: 'Vivid orange structured bag with sculptural handles and a chain strap against a charcoal background',
-    description: 'A vivid, compact silhouette with sculptural handles and a fine chain strap. A confident accent for day or evening.',
-  },
-  {
     id: 'solenne-top-handle',
     slug: 'solenne-top-handle',
     name: 'Solenne Top Handle',
@@ -89,7 +89,7 @@ export const products = [
   },
 ]
 
-export const categories = ['All bags', 'Tote Bags', 'Shoulder Bags', 'Handheld Bags', 'Mini Bags', 'Clutch Bags']
+export const categories = ['All bags', 'Special Edition', 'Tote Bags', 'Shoulder Bags', 'Handheld Bags', 'Mini Bags', 'Clutch Bags']
 
 export function formatPrice(price) {
   return new Intl.NumberFormat('en-US', {

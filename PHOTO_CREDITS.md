@@ -10,7 +10,6 @@ The optimized WebP files in `public/images` were downloaded from these Unsplash 
 | Forma Hobo (`atelier-sm`, `atelier-lg`) | Kimia Kazemi | [Black leather bag against a white wall](https://unsplash.com/photos/a-black-leather-duffel-bag-rests-against-a-white-wall-dfBa1wgTqKc) |
 | Nocturne Mini (`nocturne-sm`, `nocturne-lg`) | Fauzan Fathullah | [Black leather handbag](https://unsplash.com/photos/a-black-leather-handbag-vCLzqu_xpzw) |
 | Céleste Top Handle (`brown-classic-sm`, `brown-classic-lg`) | personalgraphic.com | [Brown leather handbag on white](https://unsplash.com/photos/a-brown-leather-handbag-on-a-white-background-zxPo13geJ5U) |
-| Solstice Chain (`solstice-sm`, `solstice-lg`) | Reza Abdollahi | [A textured leather tote bag with tan handles](https://unsplash.com/photos/a-textured-leather-tote-bag-with-tan-handles-A3CTF4T_erU) |
 | Solenne Top Handle (`solenne-sm`, `solenne-lg`) | Ali Aziz | [Woman with brown handbag in Paris](https://unsplash.com/photos/woman-with-brown-handbag-in-paris-xQaVLhsfLZ4) |
 | Marais Clutch (`marais-sm`, `marais-lg`) | Ocult Store | [A brown leather clutch on a wooden surface](https://unsplash.com/photos/a-brown-leather-clutch-sits-on-a-wooden-surface-K78mXNm0zdM) |
 
