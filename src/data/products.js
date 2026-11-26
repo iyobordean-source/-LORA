@@ -4,7 +4,7 @@ export const products = [
     slug: 'special-edition',
     name: 'The Special Edition',
     category: 'Special Edition',
-    price: 799,
+    price: 700,
     video: '/videos/special-edition.mp4',
     alt: 'A special edition ÉLORA handbag shown in the supplied product video',
     description: 'A special piece from the ÉLORA edit, presented in motion. Enquire for availability and details.',
