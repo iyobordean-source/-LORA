@@ -2,6 +2,8 @@ import { Link } from 'react-router-dom'
 import { usePageMeta } from '../hooks/usePageMeta.js'
 import { Arrow } from '../components/Arrow.jsx'
 import { ProductCard } from '../components/ProductCard.jsx'
+import { FestiveOfferLink } from '../components/FestiveOfferLink.jsx'
+import { festiveOffer } from '../data/festiveOffer.js'
 import { products } from '../data/products.js'
 
 export function HomePage() {
@@ -16,6 +18,9 @@ export function HomePage() {
           <h1 id="hero-title">Quiet luxury.<br /><em>Timeless<br className="hero-mobile-break" /> presence.</em></h1>
           <p className="hero__description">Discover refined silhouettes designed to make an impression without saying too much.</p>
           <Link className="button button--dark" to="/collection">Explore collection <Arrow /></Link>
+          <FestiveOfferLink className="hero__offer">
+            A festive gesture <span>{festiveOffer.discount}% off · {festiveOffer.code}</span>
+          </FestiveOfferLink>
           <span className="hero__index">01 <i /> ÉLORA SIGNATURE</span>
         </div>
         <div className="hero__visual">
@@ -42,6 +47,9 @@ export function HomePage() {
           <div>
             <p className="eyebrow">The signature collection</p>
             <h2 id="featured-title">Made to be <em>remembered.</em></h2>
+            <FestiveOfferLink className="collection-offer">
+              Seasonal offer <span>{festiveOffer.discount}% off with {festiveOffer.code}</span>
+            </FestiveOfferLink>
           </div>
           <Link className="text-link" to="/collection">View all pieces <Arrow /></Link>
         </div>

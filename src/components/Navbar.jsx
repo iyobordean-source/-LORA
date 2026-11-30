@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
 import { siteConfig, whatsappLink } from '../config.js'
 import { Arrow } from './Arrow.jsx'
+import { FestiveAnnouncement } from './FestiveAnnouncement.jsx'
 
 const links = [
   { label: 'Shop', to: '/collection' },
@@ -14,7 +15,7 @@ export function Navbar() {
 
   return (
     <>
-      <div className="announcement-bar"><span>The art of carrying elegance.</span></div>
+      <FestiveAnnouncement />
       <header className="site-header">
         <div className="site-header__inner">
           <button
