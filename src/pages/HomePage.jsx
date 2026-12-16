@@ -7,7 +7,7 @@ import { festiveOffer } from '../data/festiveOffer.js'
 import { products } from '../data/products.js'
 
 export function HomePage() {
-  usePageMeta('ÉLORA — Quiet luxury. Timeless presence.', 'Discover ÉLORA: a considered collection of handbags shaped by quiet confidence and lasting form.')
+  usePageMeta('ÉLORA — Quiet luxury. Timeless presence.', 'Discover ÉLORA watches, handbags and jewelry, shaped by quiet confidence and lasting form.')
   const featured = products.slice(0, 3)
 
   return (
@@ -16,7 +16,7 @@ export function HomePage() {
         <div className="hero__copy">
           <p className="eyebrow hero__kicker"><span className="gold-dot" /> A study in presence</p>
           <h1 id="hero-title">Quiet luxury.<br /><em>Timeless<br className="hero-mobile-break" /> presence.</em></h1>
-          <p className="hero__description">Discover refined silhouettes designed to make an impression without saying too much.</p>
+          <p className="hero__description">Discover considered timepieces, handbags and jewelry designed to make an impression without saying too much.</p>
           <Link className="button button--dark" to="/collection">Explore collection <Arrow /></Link>
           <FestiveOfferLink className="hero__offer">
             A festive gesture <span>{festiveOffer.discount}% off · {festiveOffer.code}</span>
@@ -25,18 +25,18 @@ export function HomePage() {
         </div>
         <div className="hero__visual">
           <picture>
-            <source media="(max-width: 700px)" srcSet="/images/editorial-sm.webp" />
+            <source media="(max-width: 700px)" srcSet="/images/watch-hero-sm.jpg" />
             <img
               className="hero__image"
-              src="/images/editorial-lg.webp"
+              src="/images/watch-hero-lg.jpg"
               width="2000"
               height="1600"
-              alt="A woman in a camel coat carrying a brown leather shoulder bag on a quiet country path"
+              alt="Gold-tone wristwatch with an ivory dial on soft textured fabric"
               fetchPriority="high"
               decoding="async"
             />
           </picture>
-          <div className="hero__image-caption"><span>THE EVERYDAY, ELEVATED</span><span>ÉLORA / 01</span></div>
+          <div className="hero__image-caption"><span>TIME, THOUGHTFULLY KEPT</span><span>ÉLORA / 01</span></div>
           <span className="hero__vertical-label" aria-hidden="true">A QUIETER KIND OF STATEMENT</span>
         </div>
         <div className="hero__scroll" aria-hidden="true"><span /> Scroll to discover</div>
@@ -67,7 +67,7 @@ export function HomePage() {
       </section>
 
       <section className="closing-cta">
-        <div><p className="eyebrow">The collection awaits</p><h2>Carry what <em>moves you.</em></h2></div>
+        <div><p className="eyebrow">The collection awaits</p><h2>Pieces for <em>every moment.</em></h2></div>
         <Link className="round-link" to="/collection" aria-label="Explore the collection"><Arrow diagonal /></Link>
       </section>
     </>

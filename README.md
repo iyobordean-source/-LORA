@@ -1,6 +1,6 @@
 # ÉLORA
 
-A React and Vite boutique site for a luxury handbag concept. Product names, prices, descriptions and stock photography are starter content; replace them with confirmed ÉLORA product information and campaign photography before using the site as a live shop.
+A React and Vite boutique site for an ÉLORA watches, handbags and jewelry concept. Product names, prices, descriptions and stock photography are sample content; replace them with confirmed product information and campaign photography before using the site as a live shop.
 
 ## Run locally
 

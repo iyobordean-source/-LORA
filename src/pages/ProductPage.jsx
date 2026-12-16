@@ -20,7 +20,7 @@ export function ProductPage() {
     )
   }
 
-  const message = `Hello, I'm interested in the ${siteConfig.name} ${product.name} listed at ${formatPrice(product.price)} USD. Could you please share its availability and details?`
+  const message = `Hello, I'm interested in the ${siteConfig.name} ${product.category.toLowerCase()} piece ${product.name} (${formatPrice(product.price)} USD). Could you please share its availability and details?`
   const relatedProducts = products.filter((item) => item.id !== product.id).slice(0, 3)
 
   return (
@@ -46,12 +46,12 @@ export function ProductPage() {
             <span className="product-detail__image-label">ÉLORA / {product.category.toUpperCase()}</span>
           </div>
           <div className="product-detail__copy">
-            <p className="eyebrow"><span className="gold-dot" /> The signature collection</p>
+            <p className="eyebrow"><span className="gold-dot" /> {product.category} / {product.subcategory}</p>
             <h1 id="product-title">{product.name}</h1>
             <p className="product-detail__price">{formatPrice(product.price)} <span>USD</span></p>
             <div className="thin-rule" />
             <p className="product-detail__description">{product.description}</p>
-            <p className="product-detail__availability">For current availability, colour options and further details, please enquire with our team.</p>
+            <p className="product-detail__availability">For current availability, sizing or finish options and further details, please enquire with our team.</p>
             <a className="button button--dark product-detail__cta" href={whatsappLink(message)} target="_blank" rel="noreferrer">
               Enquire on WhatsApp <Arrow diagonal />
             </a>
@@ -63,14 +63,14 @@ export function ProductPage() {
               </details>
               <details>
                 <summary>Availability & enquiries <span>+</span></summary>
-                <p>Contact ÉLORA on WhatsApp for current availability and any additional product information.</p>
+                <p>Contact ÉLORA on WhatsApp for current availability and any additional information about this {product.category.toLowerCase()} piece.</p>
               </details>
             </div>
           </div>
         </div>
       </section>
       <section className="related-section section-pad" aria-labelledby="related-title">
-        <div className="section-heading section-heading--compact"><div><p className="eyebrow">The ÉLORA edit</p><h2 id="related-title">You may also <em>love.</em></h2></div><Link className="text-link" to="/collection">View all pieces <Arrow /></Link></div>
+        <div className="section-heading section-heading--compact"><div><p className="eyebrow">More from ÉLORA</p><h2 id="related-title">You may also <em>love.</em></h2></div><Link className="text-link" to="/collection">View all pieces <Arrow /></Link></div>
         <div className="product-grid product-grid--featured">{relatedProducts.map((item) => <ProductCard key={item.id} product={item} />)}</div>
       </section>
     </>

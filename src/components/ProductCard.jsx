@@ -39,7 +39,7 @@ export function ProductCard({ product, eager = false }) {
         <div className="product-card__meta">
           <div>
             <h3>{product.name}</h3>
-            <p>{product.category}</p>
+            <p>{product.subcategory || product.category}</p>
           </div>
           <p className="product-card__price">{formatPrice(product.price)}</p>
         </div>
