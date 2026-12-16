@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: 'ÉLORA',
-  whatsappNumber: (import.meta.env.VITE_WHATSAPP_NUMBER || '16134688087').replace(/\D/g, ''),
+  whatsappNumber: (import.meta.env.VITE_WHATSAPP_NUMBER || '14503179962').replace(/\D/g, ''),
   instagramUrl: import.meta.env.VITE_INSTAGRAM_URL || 'https://www.instagram.com/',
 }
 
